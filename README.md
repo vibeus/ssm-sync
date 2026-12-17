@@ -6,7 +6,7 @@ AWS SSM using Terraform.
 # Install
 
 ```shell
-go install github.com/vibeus/ssm-sync@v1.0.4
+go install github.com/vibeus/ssm-sync@v1.1.0
 ```
 
 # Usage
